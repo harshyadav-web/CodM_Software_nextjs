@@ -30,10 +30,10 @@ export default function Section2() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/blog-details">Career Compass: Navigating Your Professional Path</Link>
+                                        <Link href="/blog-details">Price Rule</Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>Our blog covers a wide range of topics, from tips for optimizing your hiring process </p>
+                                    <p>A systematic approach guiding businesses in setting prices for products or services, balancing factors like demand, costs </p>
                                     <div className="space16" />
                                     <Link href="/blog-details" className="learn">
                                         Read More
@@ -59,10 +59,10 @@ export default function Section2() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/blog-details">Talent Chronicles: Stories from the Hiring Frontline</Link>
+                                        <Link href="/blog-details">Salesforce winter 23 release</Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>Whether you're a hiring manager looking to stay ahead of industry trends or a candidate </p>
+                                    <p>In Salesforce CPQ, Product Validation Rules empower businesses to enforce specific criteria or conditions to ensure accurate configuration</p>
                                     <div className="space16" />
                                     <Link href="/blog-details" className="learn">
                                         Read More
@@ -88,10 +88,10 @@ export default function Section2() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/blog-details">Recruitology: Where Recruitment Meets Technology</Link>
+                                        <Link href="/blog-details">Salesforce winter 24 release</Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>Stay tuned for regular updates and valuable insights from our team of staffing experts. </p>
+                                    <p>Winter ’24 Release brings powerful new features, enhancements, and innovations to elevate productivity and customer experiences.</p>
                                     <div className="space16" />
                                     <Link href="/blog-details" className="learn">
                                         Read More

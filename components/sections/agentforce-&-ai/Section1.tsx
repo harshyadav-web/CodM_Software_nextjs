@@ -30,7 +30,7 @@ export default function Section1() {
                                             </Link>
                                         </li>
                                         <li>
-                                            <Link href="/error">
+                                            <Link href="/education-cloud">
                                                 Education Cloud
                                                 <span>
                                                     <i className="fa-regular fa-arrow-right" />
@@ -64,12 +64,9 @@ export default function Section1() {
                                 </div>
                                 <div className="details-box2">
                                     <h3>Download Brochure</h3>
-                                    {/* <p>Join us on this journey as we share our expertise, ignite conversations</p> */}
+                                    <p>Boost your business with our customised CRM solutions. Optimised processes, improved customer relationships and scalable growth we deliver innovations for your success.</p>
                                     <div className="space10" />
-                                    <Link href="#" className="download-btn1">
-                                        <img src="assets/img/icons/download-icon.png" alt="" /> Pdf Download
-                                    </Link>
-                                    <Link href="#" className="download-btn2">
+                                    <Link href="/assets/img/codmsoftware_pdf/CodM_Software_Portfolio_Profile.pdf" className="download-btn1">
                                         <img src="assets/img/icons/download-icon.png" alt="" /> Pdf Download
                                     </Link>
                                 </div>
@@ -78,22 +75,26 @@ export default function Section1() {
                                     <div className="space10" />
                                     <ul className="icons">
                                         <li>
-                                            <Link href="#">
-                                                <i className="fa-brands fa-youtube" />
-                                            </Link>
-                                        </li>
-                                        <li>
-                                            <Link href="#">
+                                             <Link href="https://x.com/CodMSoftware"
+                                                target="_blank" rel="noopener noreferrer">
                                                 <i className="fa-brands fa-x-twitter" />
                                             </Link>
                                         </li>
                                         <li>
-                                            <Link href="#">
+                                            <Link href="https://www.linkedin.com/company/codmsoftware/"
+                                                target="_blank" rel="noopener noreferrer">
                                                 <i className="fa-brands fa-linkedin-in" />
                                             </Link>
                                         </li>
                                         <li>
-                                            <Link href="#">
+                                           <Link href="https://www.youtube.com/@CodMSoftware"
+                                                target="_blank" rel="noopener noreferrer">
+                                                <i className="fa-brands fa-youtube" />
+                                            </Link>
+                                        </li>
+                                        <li>
+                                            <Link href="https://in.pinterest.com/codmsoftware"
+                                                target="_blank" rel="noopener noreferrer">
                                                 <i className="fa-brands fa-pinterest" />
                                             </Link>
                                         </li>
@@ -112,15 +113,21 @@ export default function Section1() {
                                         <h2>Agentforce & AI </h2>
                                         <div className="space16" />
                                         <p>Agentforce provides customer service agents with tools and real-time data to boost productivity, resolve issues, and offer personalized solutions.</p>
+                                        <div className="space10" />
                                         <p>AI in Salesforce uses Einstein to automate manual tasks, provide better insights, forecast trends, and guide agents with smart suggestions to improve efficiency and customer satisfaction.</p>
                                         <div className="space30" />
                                         <h3>Benefits of Agentforce and AI in Salesforce</h3>
                                         <div className="space16" />
                                         <p>1. Improved Agent Productivity- Agents can access everything in one place to reduce the overall data handling time whether it is customer data, knowledge bases, or workflow.</p>
+                                        <div className="space10" />
                                         <p>2. Enhanced Customer Experience- We provide personalized interaction that are powered by AI suggestions, and advanced analytics to create more meaning ful interactions.</p>
+                                        <div className="space10" />
                                         <p>3. Faster Case Resolution- Automation tools are used to ensure all the cases are addressed on priority by the agents.</p>
+                                        <div className="space10" />
                                         <p>4. Data-Driven Decisions- To help the managers observe performance and forecast customer needs accurately AI-driven tools are used.</p>
+                                        <div className="space10" />
                                         <p>5. Seamless Collaboration- To help agents to share the best practices and work together in real-time integrated communication tools are used.</p>
+                                        <div className="space10" />
                                         <p>6. Scalability- AI-powered solutions can help transform workload without any compromise in the service quality irrespective of the team size.</p>
                                         <div className="space30" />
                                         <h3>Why Choose CodM Software for Agentforce & AI Services?</h3>

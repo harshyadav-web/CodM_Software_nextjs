@@ -10,7 +10,7 @@ export default function Section1() {
                         <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
-                                    <img src="assets/img/blog/blog2-img1.png" alt="" />
+                                    <img src="assets/img/blog/omniscript-data.png" alt="" />
                                 </div>
                                 <div className="heading5">
                                     <div className="tags">
@@ -22,12 +22,12 @@ export default function Section1() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/">Best Practices Omniscript & Data Mapper and IP</Link>
+                                        <Link href="/omnistudio-vlocity">Best Practices Omniscript & Data Mapper and IP</Link>
                                     </h4>
                                     <div className="space16" />
                                     <p>Our blog shares IT insights, industry trends, and expert tips to help businesses and professionals grow.</p>
                                     <div className="space16" />
-                                    <Link href="/" className="learn">
+                                    <Link href="/omnistudio-vlocity" className="learn">
                                         Read More
                                         <span>
                                             <i className="fa-solid fa-arrow-right" />
@@ -39,7 +39,7 @@ export default function Section1() {
                         <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
-                                    <img src="assets/img/blog/blog2-img2.png" alt="" />
+                                    <img src="assets/img/blog/financial-services-cloud.png" alt="" />
                                 </div>
                                 <div className="heading5">
                                     <div className="tags">
@@ -51,10 +51,10 @@ export default function Section1() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/">Financial Services Cloud: Key Features for 2025</Link>
+                                        <Link href="/financial-service-2025"> Financial Services Cloud: Key Features for 2025 </Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>Whether you're a hiring manager looking to stay ahead of industry trends or a candidate </p>
+                                    <p>Financial Services Cloud (FSC) is a specialized CRM platform designed to meet the unique needs </p>
                                     <div className="space16" />
                                     <Link href="/" className="learn">
                                         Read More
@@ -68,7 +68,7 @@ export default function Section1() {
                         <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
-                                    <img src="assets/img/blog/blog2-img3.png" alt="" />
+                                    <img src="assets/img/blog/custom-domains.png" alt="" />
                                 </div>
                                 <div className="heading5">
                                     <div className="tags">
@@ -80,12 +80,12 @@ export default function Section1() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/">Configuring Custom Domains in Salesforce</Link>
+                                        <Link href="/error">Configuring Custom Domains in Salesforce</Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>Salesforce Financial Services Cloud (FSC) is a specialized CRM platform designed to meet the unique needs </p>
+                                    <p>Setting up a custom domain in Salesforce allows companies to personalize their Salesforce URLs </p>
                                     <div className="space16" />
-                                    <Link href="/" className="learn">
+                                    <Link href="/error" className="learn">
                                         Read More
                                         <span>
                                             <i className="fa-solid fa-arrow-right" />
@@ -94,7 +94,7 @@ export default function Section1() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6">
+                        {/* <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
                                     <img src="assets/img/blog/blog2-img4.png" alt="" />
@@ -122,8 +122,8 @@ export default function Section1() {
                                     </Link>
                                 </div>
                             </div>
-                        </div>
-                        <div className="col-lg-4 col-md-6">
+                        </div> */}
+                        {/* <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
                                     <img src="assets/img/blog/blog2-img5.png" alt="" />
@@ -151,7 +151,7 @@ export default function Section1() {
                                     </Link>
                                 </div>
                             </div>
-                        </div>
+                        </div> */}
                         <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
@@ -167,12 +167,12 @@ export default function Section1() {
                                         </Link>
                                     </div>
                                     <h4>
-                                        <Link href="/">Salesforce winter 23 release</Link>
+                                        <Link href="/winter23">Salesforce winter 23 release</Link>
                                     </h4>
                                     <div className="space16" />
-                                    <p>In Salesforce CPQ, Product Validation Rules empower businesses to enforce specific criteria or conditions to ensure accurate configuration</p>
+                                    <p>Winter ’23 Release brings powerful new features, enhancements, and innovations to elevate productivity and customer experiences.</p>
                                     <div className="space16" />
-                                    <Link href="/" className="learn">
+                                    <Link href="/winter23" className="learn">
                                         Read More
                                         <span>
                                             <i className="fa-solid fa-arrow-right" />
@@ -181,7 +181,7 @@ export default function Section1() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6">
+                        {/* <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
                                     <img src="assets/img/blog/blog2-img7.png" alt="" />
@@ -209,7 +209,7 @@ export default function Section1() {
                                     </Link>
                                 </div>
                             </div>
-                        </div>
+                        </div> */}
                         <div className="col-lg-4 col-md-6">
                             <div className="blog2-box">
                                 <div className="image">
@@ -218,10 +218,10 @@ export default function Section1() {
                                 <div className="heading5">
                                     <div className="tags">
                                         <Link href="#">
-                                            <img src="assets/img/icons/date2.png" alt="" /> 2 October 2022
+                                            <img src="assets/img/icons/date2.png" alt="" /> 2 October 2024
                                         </Link>
                                         <Link href="#">
-                                            <img src="assets/img/icons/user2.png" alt="" /> Ben Stokes
+                                            <img src="assets/img/icons/user2.png" alt="" /> Ankit Rawat
                                         </Link>
                                     </div>
                                     <h4>

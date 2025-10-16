@@ -190,7 +190,7 @@ export default function MainMenu() {
                         </div> */}
             </li>
             <li>
-                <Link href="/about">Company</Link>
+                <Link href="/about-us">Company</Link>
             </li>
             <li className="dropdown-menu-parrent">
                 <Link href="#" className="main1">
@@ -233,7 +233,7 @@ export default function MainMenu() {
                                         <Link href="/agentforce-&-ai">Agentforce</Link>
                                     </li>
                                     <li>
-                                        <Link href="/error">Education</Link>
+                                        <Link href="/education-cloud">Education</Link>
                                     </li>
                                     <li>
                                         <Link href="/error">Customer 360</Link>
@@ -249,7 +249,7 @@ export default function MainMenu() {
                                         <Link href="/blog">Blog</Link>
                                     </li>
                                     <li>
-                                        <Link href="/blog-details-left">Details Left</Link>
+                                        <Link href="/Omnistudio_Vlocity">Details Left</Link>
                                     </li>
                                     <li>
                                         <Link href="/blog-details-right">Details Right</Link>
@@ -301,11 +301,11 @@ export default function MainMenu() {
                     </div>
                 </div>
             </li>
-            {/* <li className="dropdown-menu-parrent">
-                <Link href="/error" className="main1">
+            <li className="dropdown-menu-parrent">
+                <Link href="/field-history-tracking" className="main1">
                     Product 
-                    <i className="fa-solid fa-angle-down" />
-                </Link> */}
+                    {/* <i className="fa-solid fa-angle-down" /> */}
+                </Link>
                 {/* <div className="mega-menu-all">
                     <div className="row">
                         <div className="col-md-3">
@@ -386,7 +386,7 @@ export default function MainMenu() {
                         </div>
                     </div>
                 </div> */}
-            {/* </li> */}
+            </li>
             <li className="dropdown-menu-parrent">
                 <Link href="#" className="main1">
                     Blog <i className="fa-solid fa-angle-down" />
@@ -394,13 +394,19 @@ export default function MainMenu() {
                 
                 <ul>
                     <li>
-                        <Link href="/blog">Financial Services Cloud</Link>
+                        <Link href="/financial-service-2025">Financial Services Cloud</Link>
                     </li>
                     <li>
-                        <Link href="/blog">Configuring Custom Domains in Salesforce</Link>
+                        <Link href="/blog">Configuring Custom Domains</Link>
                     </li>
                     <li>
-                        <Link href="/blog">Omniscript & Data Mapper and IP</Link>
+                        <Link href="/omnistudio-vlocity">Omniscript & Data Mapper and IP</Link>
+                    </li>
+                    <li>
+                        <Link href="/blog">Winter 24 release</Link>
+                    </li>
+                    <li>
+                        <Link href="/winter23">Winter 23 release</Link>
                     </li>
                 </ul>
 
